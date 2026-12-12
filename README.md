@@ -12,7 +12,7 @@ Happy PetshoPC é um jogo de gerenciamento e caos com estética Y2K, ambientado 
 
 Sua missão é concluir as tarefas do dia sem deixar o sistema virar um caos.
 
-# A ideia central
+# Ideia central
 Em vez de um jogo dentro de uma tela, aqui a interface é o jogo. Janelas, ícones, pastas, barra de tarefas e painel de controle são a mecânica. Os mascotes funcionam como um segundo cursor: eles mexem nos mesmos elementos que você usa.
 
 # Como se joga
