@@ -1,7 +1,7 @@
 # Interfaces_GamesII_Luna
 # Happy PetshoPC
 Um jogo de desktop em que a área de trabalho é o campo de batalha, e um cachorro e um gato disputam o controle do seu computador.
-O nome é um trocadilho entre petshop e PC: o computador vira um petshop cheio de bichos soltos.
+O nome é um trocadilho entre petshop e PC: o computador vira um petshop com bichos soltos.
 
 # Sobre o jogo
 Happy PetshoPC é um jogo de gerenciamento e caos com estética Y2K, ambientado em um computador pastel e pontilhado do ano 2000. Você é a pessoa usando o PC. Dois assistentes virtuais vivem dentro dele e ficam tentando "ajudar":
