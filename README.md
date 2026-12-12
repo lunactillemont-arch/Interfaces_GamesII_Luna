@@ -1,9 +1,7 @@
 # Interfaces_GamesII_Luna
 # Happy PetshoPC
 
-+4
-23:51
-
+https://github.com/user-attachments/assets/177b15cc-3d37-47bc-b350-389ae365c2bc
 
 Um jogo de desktop em que a área de trabalho é o campo de batalha, e um cachorro e um gato disputam o controle do seu computador.
 O nome é um trocadilho entre petshop e PC: o computador vira um petshop com bichos soltos.
